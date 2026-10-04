@@ -1,0 +1,16 @@
+* text=auto
+*.py text eol=lf
+*.java text eol=lf
+*.json text eol=lf
+*.mcmeta text eol=lf
+*.mcfunction text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+*.command text eol=lf
+*.bat text eol=crlf
+*.nbt binary
+*.png binary
+
+# The map generator writes these large, repetitive batches.
+legacy/ustc_pvp/data/ustc_pvp/function/reset/** linguist-generated=true
+legacy/ustc_pvp/data/ustc_pvp/function/terrain/** linguist-generated=true

@@ -1,0 +1,59 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:crossbow",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_data": {
+                  "pvpshot": {
+                    "weapon": "potion_crossbow"
+                  }
+                },
+                "minecraft:unbreakable": {},
+                "minecraft:item_name": {
+                  "text": "药水弩",
+                  "italic": false,
+                  "color": "light_purple"
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "中远距离 · 命中随机范围效果",
+                    "italic": false,
+                    "color": "gray"
+                  },
+                  {
+                    "text": "岩浆点燃 / 箭雨 / 苦力怕 / 闪电 / 漂浮药水",
+                    "italic": false,
+                    "color": "dark_purple"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 16
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

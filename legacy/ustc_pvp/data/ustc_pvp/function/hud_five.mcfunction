@@ -1,0 +1,1 @@
+$bossbar set ustc_pvp:points name [{"text":"五点  |  ","color":"white"},{"text":"A   ","color":"$(a)"},{"text":"G   ","color":"$(b)"},{"text":"Y   ","color":"$(c)"},{"text":"D   ","color":"$(d)"},{"text":"L   ","color":"$(e)"},{"text":"A青 G绿 Y黄 D深绿 L浅紫 · 红/蓝只表示玩家","color":"gray"}]

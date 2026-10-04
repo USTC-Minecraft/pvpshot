@@ -1,0 +1,11 @@
+PVP Shot
+
+The project's own source code is distributed under the Apache License, Version 2.0.
+See LICENSE for the full license text.
+
+Minecraft, Fabric, authlib-injector and other third-party components retain their
+respective names, notices and licenses. Their runtime binaries are not included
+in this source repository. The campus world and player data are not included.
+
+Formatting tools used during source organization are Black and google-java-format;
+their source or binaries are not vendored here.
