@@ -4,6 +4,8 @@
 
 **源码状态：当前已收录数据包和 Java agent 工程。线上后来迁移到了 Fabric，Fabric 原始工程尚未找到，`fabric/` 暂为接入说明，不能用本仓库宣称重建当前线上 Fabric 模组。**
 
+开火或爆炸时掉帧，可先查看[玩家画面设置与对照方法](docs/combat-fps.md)。服主可用[特效减量工具](docs/combat-particles.md)离线处理受支持的模组版本。
+
 | 目录 | 内容 | 状态 |
 |---|---|---|
 | [`legacy/`](legacy/README.md) | 数据包、Java agent、生成器和官方引擎测试 | 已整理，保留原项目相对路径 |
